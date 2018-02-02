@@ -1,0 +1,67 @@
+Elastic search install
+
+-create user other than root
+-jdk 8+
+- download zip
+- unzip
+
+
+[root@middlinf elasticsearch]# sysctl -w vm.max_map_count=262144
+
+- bin/elasticsearch
+
+-vi /etc/security/limits.conf 
+	elasticsearch  soft nofile 85536
+	elasticsearch  hard nofile 85536
+
+
+(default user elastic/middleware2017)
+- install x-pack for elasticsearch locally
+	bin/elasticsearch-plugin install file:///tmp/x-pack-5.6.2.zip 
+
+- install x-pack for kibana locally
+	 ./kibana-plugin install file:///tmp/x-pack-5.6.2.zip 
+
+- changed password for elastic user from managment tab http://middlinf.ote.gr:5601/app/kibana#/management?_g=%28%29
+
+- installed filebeat
+
+[root@middlinf elasticsearch]# rpm -ivh filebeat-5.6.2-x86_64.rpm 
+Preparing...                          ################################# [100%]
+        package filebeat-5.6.2-1.x86_64 is already installed
+
+wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-5.6.6-x86_64.rpm
+
+[root@middlinf elasticsearch]# 
+
+- downloaded and installed logtash
+
+- Installed Grok Filter Plugin and geoip and x-pack
+[elasticsearch@middlinf bin]$ ./logstash-plugin install logstash-filter-geoip
+                              ./logstash-plugin install logstash-filter-grok
+            		      ./logstash-plugin install x-pack
+
+
+-----------------------------------------------------
+- To verify your configuration
+[elasticsearch@middlinf logstash-5.6.2]$ bin/logstash -f first-pipeline.conf --config.test_and_exit
+- Enable automatic config reloading so that you don’t have to stop and restart Logstash every time you modify the configuration file
+bin/logstash -f first-pipeline.conf --config.reload.automatic
+
+- Kibana search example:
+host=middlinf.ote.gr AND (status=403 OR status=404)
+
+
+logstash.conf
+
+
+-Free licence for x-pack: 
+https://www.elastic.co/guide/en/x-pack/5.6/installing-license.html
+curl -XPUT -u elastic:middleware2017 'http://middlinf.ote.gr:9200/_xpack/license?acknowledge=true' -H "Content-Type: application/json" -d @x-pack.license 
+
+
+
+
+
+
+
