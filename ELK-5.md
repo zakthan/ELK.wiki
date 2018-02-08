@@ -64,6 +64,8 @@ curl -XPUT -u elastic:middleware2017 'http://middlinf.ote.gr:9200/_xpack/license
 wget https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-5.6.7-x86_64.rpm
 --2018-02-08 14:17:49--  https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-5.6.7-x86_64.rpm
 
+rpm -ivh metricbeat-5.6.7-x86_64.rpm 
+
 
 
 
