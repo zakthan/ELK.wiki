@@ -66,6 +66,10 @@ wget https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-5.6.7-x8
 
 rpm -ivh metricbeat-5.6.7-x86_64.rpm 
 
+From the directory where you installed Metricbeat, run the import_dashboards script.
+
+./scripts/import_dashboards
+
 
 
 
