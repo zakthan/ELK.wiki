@@ -59,6 +59,10 @@ logstash.conf
 https://www.elastic.co/guide/en/x-pack/5.6/installing-license.html
 curl -XPUT -u elastic:middleware2017 'http://middlinf.ote.gr:9200/_xpack/license?acknowledge=true' -H "Content-Type: application/json" -d @x-pack.license 
 
+=  Metricbeat
+
+wget https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-5.6.7-x86_64.rpm
+--2018-02-08 14:17:49--  https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-5.6.7-x86_64.rpm
 
 
 
