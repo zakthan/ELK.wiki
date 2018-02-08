@@ -71,6 +71,9 @@ From the directory where you installed Metricbeat, run the import_dashboards scr
 ./scripts/import_dashboards
 
 
+= Alerting for Elasticsearch (watcher)
+
+https://www.elastic.co/subscriptions
 
 
 
