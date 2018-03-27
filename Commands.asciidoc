@@ -1,0 +1,16 @@
+= elasticsearch-plugin
+
+
+[elasticsearch@middlinf elasticsearch-5.6.2]$ bin/elasticsearch-plugin -h
+
+A tool for managing installed elasticsearch plugins
+
+Commands
+
+--------
+
+list - Lists installed elasticsearch plugins
+
+install - Install a plugin
+
+remove - removes a plugin from Elasticsearch
