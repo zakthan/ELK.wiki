@@ -62,7 +62,7 @@ Each Elasticsearch shard is a Lucene index. There is a maximum number of documen
 
 
 
-== Why Cluster status is yellow.
+= Why Cluster status is yellow.
 
 **The replica shards have not been allocated to a node.**
 
