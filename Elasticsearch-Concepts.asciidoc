@@ -62,4 +62,10 @@ Each Elasticsearch shard is a Lucene index. There is a maximum number of documen
 
 
 
+== Why Cluster status is yellow.
 
+**The replica shards have not been allocated to a node.**
+
+A cluster health of yellow means that all primary shards are up and running (the cluster is capable of serving any request successfully) but not all replica shards are active. In fact, all three replica shards are currently unassigned—they haven’t been allocated to a node. It doesn’t make sense to store copies of the same data on the same node. If we were to lose that node, we would lose all copies of our data.
+
+Currently, our cluster is fully functional but at risk of data loss in case of hardware failure.
