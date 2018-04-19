@@ -1,6 +1,12 @@
-== Install java 8+ and setup bashrc
+*  Install java 8+ and setup bashrc
 
 JAVA_HOME=/home/elkuser/jdk1.8.0_161
 
 PATH=$JAVA_HOME/bin:$PATH
+
+*  download the Elasticsearch 6.2.4 tar and extract
+
+curl -kL -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.2.4.tar.gz
+
+tar xvf elasticsearch-6.2.4.tar.gz 
 
