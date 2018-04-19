@@ -1,0 +1,2 @@
+== Install java 8+ and setup bashrc
+
