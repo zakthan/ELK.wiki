@@ -9,4 +9,7 @@ PATH=$JAVA_HOME/bin:$PATH
 curl -kL -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.2.4.tar.gz
 
 tar xvf elasticsearch-6.2.4.tar.gz 
+* Download and install Kibana
+
+
 
