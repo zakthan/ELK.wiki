@@ -1,2 +1,5 @@
 == Install java 8+ and setup bashrc
 
+JAVA_HOME=/home/elkuser/jdk1.8.0_161
+PATH=$JAVA_HOME/bin:$PATH
+
