@@ -72,6 +72,8 @@ node.data: false
 node.ingest: false
 search.remote.connect: false
 
+* If you use dedicated masters, just list your three dedicated masters and call it a day. This setting is configured in elasticsearch.yml
+
 
 
 
