@@ -16,5 +16,15 @@ wget https://artifacts.elastic.co/downloads/kibana/kibana-6.2.4-linux-x86_64.tar
 
 tar xvf kibana-6.2.4-linux-x86_64.tar.gz
 
+* Setup Elasticsearch cluster
+
+https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configuration-changes.html#unicast
+
+https://www.elastic.co/guide/en/elasticsearch/guide/current/scale.html
+
+https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html
+
+
+
 
 
