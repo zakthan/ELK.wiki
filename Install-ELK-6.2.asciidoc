@@ -37,6 +37,9 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/system-config.ht
 elkuser        hard    nofile           65536
 elkuser        soft    nofile           65536 
 
+* Elasticsearch uses a mmapfs directory by default to store its indices
+
+Update the vm.max_map_count setting in /etc/sysctl.conf to 262144
 
 * Setup Elasticsearch cluster
 
