@@ -24,6 +24,12 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/system-config.ht
 
 - vm.swappiness=1
 
+. Enable bootstrap.memory_lockedit
+
+- Set bootstrap.memory_lock: true in config/elasticsearch.yml
+
+. Set memlock to unlimited in /etc/security/limits.conf
+
 * Setup Elasticsearch cluster
 
 https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configuration-changes.html#unicast
