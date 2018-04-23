@@ -62,6 +62,19 @@ https://www.elastic.co/guide/en/elasticsearch/guide/current/scale.html
 https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html
 
 
+* Copy elastic_data folder to elastic_master
+* change port from 9200 to 9201
+* change node name
+* Change node to be only data:
+
+node.master:  true
+node.data: false
+node.ingest: false
+search.remote.connect: false
+
+
+
+
 * Download and install Kibana
 
 wget https://artifacts.elastic.co/downloads/kibana/kibana-6.2.4-linux-x86_64.tar.gz
