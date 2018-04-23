@@ -30,6 +30,9 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/system-config.ht
 
 . Set memlock to unlimited in /etc/security/limits.conf
 
+. mkdir /elk/tmp; export ES_JAVA_OPTS="$ES_JAVA_OPTS -Djava.io.tmpdir=/elk/tmp"
+
+
 * Setup Elasticsearch cluster
 
 https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configuration-changes.html#unicast
