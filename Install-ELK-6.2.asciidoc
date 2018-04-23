@@ -41,6 +41,10 @@ elkuser        soft    nofile           65536
 
 Update the vm.max_map_count setting in /etc/sysctl.conf to 262144
 
+* Threads 
+
+Set nproc to 4096 in /etc/security/limits.conf.
+
 * Setup Elasticsearch cluster
 
 https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configuration-changes.html#unicast
