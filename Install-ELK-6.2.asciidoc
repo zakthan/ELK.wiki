@@ -32,6 +32,11 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/system-config.ht
 
 . mkdir /elk/tmp; export ES_JAVA_OPTS="$ES_JAVA_OPTS -Djava.io.tmpdir=/elk/tmp"
 
+*  File Descriptors /etc/security/limits.conf
+
+elkuser        hard    nofile           65536
+elkuser        soft    nofile           65536 
+
 
 * Setup Elasticsearch cluster
 
