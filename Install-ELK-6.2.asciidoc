@@ -49,6 +49,9 @@ Set nproc to 4096 in /etc/security/limits.conf.
 
 Set networkaddress.cache.ttl=60 in jdk1.8.0_161/jre/lib/security/java.security
 
+* Allow the Elasticsearch process the ability to write files of unlimited size
+
+This can be done via /etc/security/limits.conf using the fsize setting to unlimited
 
 * Setup Elasticsearch cluster
 
