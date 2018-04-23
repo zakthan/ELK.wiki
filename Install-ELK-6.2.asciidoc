@@ -45,6 +45,11 @@ Update the vm.max_map_count setting in /etc/sysctl.conf to 262144
 
 Set nproc to 4096 in /etc/security/limits.conf.
 
+* Java dns cache
+
+Set networkaddress.cache.ttl=60 in jdk1.8.0_161/jre/lib/security/java.security
+
+
 * Setup Elasticsearch cluster
 
 https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configuration-changes.html#unicast
@@ -52,7 +57,6 @@ https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configurat
 https://www.elastic.co/guide/en/elasticsearch/guide/current/scale.html
 
 https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-node.html
-
 
 
 * Download and install Kibana
