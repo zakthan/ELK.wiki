@@ -95,10 +95,10 @@ To use a local client node to load balance Kibana requests:
 * Install Elasticsearch on the same machine as Kibana.
 Configure the node as a Coordinating only node. In elasticsearch.yml, set node.data, node.master and node.ingest to false:
 
-# 3. You want this node to be neither master nor data node nor ingest node, but
-#    to act as a "search load balancer" (fetching data from nodes,
-#    aggregating results, etc.)
-#
+\#  You want this node to be neither master nor data node nor ingest node, but
+\#    to act as a "search load balancer" (fetching data from nodes,
+\#    aggregating results, etc.)
+\#
 node.master: false
 node.data: false
 node.ingest: false
@@ -110,7 +110,7 @@ Check your transport and HTTP host configs in elasticsearch.yml under network.ho
 network.host: localhost
 http.port: 9202
 
-# by default transport.host refers to network.host
+\# by default transport.host refers to network.host
 transport.host: <external ip>
 transport.tcp.port: 9300 - 9400
 Make sure Kibana is configured to point to your local client node. In kibana.yml, the elasticsearch.url should be set to localhost:9200.
