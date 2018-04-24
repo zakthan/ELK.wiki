@@ -1,3 +1,5 @@
+=  Java
+
 *  Install java 8+ and setup bashrc
 
 JAVA_HOME=/home/elkuser/jdk1.8.0_161
@@ -10,7 +12,7 @@ curl -kL -O https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6
 
 tar xvf elasticsearch-6.2.4.tar.gz 
 
-* Important System Configuration
+=  Important System Configuration
 
 https://www.elastic.co/guide/en/elasticsearch/reference/current/system-config.html#system-config
 
@@ -53,7 +55,7 @@ Set networkaddress.cache.ttl=60 in jdk1.8.0_161/jre/lib/security/java.security
 
 This can be done via /etc/security/limits.conf using the fsize setting to unlimited
 
-* Setup Elasticsearch cluster
+= Setup Elasticsearch cluster
 
 https://www.elastic.co/guide/en/elasticsearch/guide/current/important-configuration-changes.html#unicast
 
