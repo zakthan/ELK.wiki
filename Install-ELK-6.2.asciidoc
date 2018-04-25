@@ -145,7 +145,7 @@ filebeat.prospectors:
 
   paths:
 
-    \- /var/log/*.log
+    '- /var/log/*.log'
 
 output.logstash:
 
