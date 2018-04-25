@@ -146,7 +146,8 @@ Example:
 filebeat.prospectors:
 
 `- type: log`
-
+'# Change to true to enable this prospector configuration.'
+  enabled: true
   paths:
 
 `- /var/log/*.log`
