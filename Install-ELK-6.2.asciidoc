@@ -141,7 +141,7 @@ Example:
 
 filebeat.prospectors:
 
-\- type: log
+`- type: log`
 
   paths:
 
