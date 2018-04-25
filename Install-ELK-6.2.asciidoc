@@ -141,11 +141,11 @@ Example:
 
 filebeat.prospectors:
 
-- type: log
+\- type: log
 
   paths:
 
-    - /var/log/*.log
+    \- /var/log/*.log
 
 output.logstash:
 
