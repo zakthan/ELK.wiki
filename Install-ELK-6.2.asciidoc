@@ -165,6 +165,40 @@ output.logstash:
 
 In this example, there are 4 workers participating in load balancing.
 
+= Systemd startup scripts example
+
+Because security/limits.conf is used from PAM , systemd needs nofile,nprocs,memlocked redefined
+
+[Unit]
+
+Description=logstash
+
+After=network.target
+
+[Service]
+
+LimitNPROC=4096
+
+LimitNOFILE=65536
+
+LimitMEMLOCK=infinity
+
+User=elkuser
+
+Type=simple
+
+EnvironmentFile=-/home/elkuser/systemd_env_files/logstash.env
+
+ExecStart=/elk/logstash-6.2.4/bin/logstash -f /elk/logstash-6.2.4/pipelines/test-pipeline.conf
+
+RemainAfterExit=yes
+
+PIDFile=/var/run/zabbix/logstash.pid
+
+[Install]
+
+WantedBy=multi-user.target
+
 
 
 
