@@ -203,5 +203,7 @@ WantedBy=multi-user.target
 
 == Enable cors at elasticsearch
 cors
+
 http.cors.allow-origin: "/.*/"
+
 http.cors.enabled: true
